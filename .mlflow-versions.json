@@ -1,7 +1,7 @@
 {
   "mlflow": {
-    "python": "3.18.2",
+    "python": "3.19.0",
     "go": "0.2.2"
   },
-  "last_updated": "2026-12-18T06:05:26Z"
+  "last_updated": "2026-12-21T06:42:48Z"
 }
